@@ -12,12 +12,15 @@ Slides, announcements and everything else are on Toledo.
 
 Solutions are added to the `solutions` folder after each practical session.
 
+From session 3 on, the notebooks need a GPU: in Colab choose **Runtime > Change runtime type > T4 GPU** before running the cells.
+
 ## Practical sessions
 
 | Session | Date | Notebook | Colab |
 |---|---|---|---|
 | 1 | 7 Oct 2026 | [practical 1](practicals/compling_practical1_2627.ipynb) | [open in Colab](https://colab.research.google.com/github/timvdc/computational-linguistics-course/blob/main/practicals/compling_practical1_2627.ipynb) |
 | 2 | 21 Oct 2026 | [practical 2](practicals/compling_practical2_2627.ipynb) | [open in Colab](https://colab.research.google.com/github/timvdc/computational-linguistics-course/blob/main/practicals/compling_practical2_2627.ipynb) |
+| 3 | 4 Nov 2026 | [practical 3](practicals/compling_practical3_2627.ipynb) | [open in Colab](https://colab.research.google.com/github/timvdc/computational-linguistics-course/blob/main/practicals/compling_practical3_2627.ipynb) |
 
 ## Solutions
 
@@ -25,3 +28,4 @@ Solutions are added to the `solutions` folder after each practical session.
 |---|---|---|
 | 1 | [practical 1 solutions](solutions/compling_practical1_2627_solutions.ipynb) | [open in Colab](https://colab.research.google.com/github/timvdc/computational-linguistics-course/blob/main/solutions/compling_practical1_2627_solutions.ipynb) |
 | 2 | [practical 2 solutions](solutions/compling_practical2_2627_solutions.ipynb) | [open in Colab](https://colab.research.google.com/github/timvdc/computational-linguistics-course/blob/main/solutions/compling_practical2_2627_solutions.ipynb) |
+| 3 | [practical 3 solutions](solutions/compling_practical3_2627_solutions.ipynb) | [open in Colab](https://colab.research.google.com/github/timvdc/computational-linguistics-course/blob/main/solutions/compling_practical3_2627_solutions.ipynb) |
