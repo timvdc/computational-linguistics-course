@@ -22,6 +22,7 @@ From session 3 on, the notebooks need a GPU: in Colab choose **Runtime > Change 
 | 2 | 21 Oct 2026 | [practical 2](practicals/compling_practical2_2627.ipynb) | [open in Colab](https://colab.research.google.com/github/timvdc/computational-linguistics-course/blob/main/practicals/compling_practical2_2627.ipynb) |
 | 3 | 4 Nov 2026 | [practical 3](practicals/compling_practical3_2627.ipynb) | [open in Colab](https://colab.research.google.com/github/timvdc/computational-linguistics-course/blob/main/practicals/compling_practical3_2627.ipynb) |
 | 4 | 18 Nov 2026 | [practical 4](practicals/compling_practical4_2627.ipynb) | [open in Colab](https://colab.research.google.com/github/timvdc/computational-linguistics-course/blob/main/practicals/compling_practical4_2627.ipynb) |
+| 5 | 2 Dec 2026 | [practical 5](practicals/compling_practical5_2627.ipynb) | [open in Colab](https://colab.research.google.com/github/timvdc/computational-linguistics-course/blob/main/practicals/compling_practical5_2627.ipynb) |
 
 ## Solutions
 
@@ -31,3 +32,4 @@ From session 3 on, the notebooks need a GPU: in Colab choose **Runtime > Change 
 | 2 | [practical 2 solutions](solutions/compling_practical2_2627_solutions.ipynb) | [open in Colab](https://colab.research.google.com/github/timvdc/computational-linguistics-course/blob/main/solutions/compling_practical2_2627_solutions.ipynb) |
 | 3 | [practical 3 solutions](solutions/compling_practical3_2627_solutions.ipynb) | [open in Colab](https://colab.research.google.com/github/timvdc/computational-linguistics-course/blob/main/solutions/compling_practical3_2627_solutions.ipynb) |
 | 4 | [practical 4 solutions](solutions/compling_practical4_2627_solutions.ipynb) | [open in Colab](https://colab.research.google.com/github/timvdc/computational-linguistics-course/blob/main/solutions/compling_practical4_2627_solutions.ipynb) |
+| 5 | [practical 5 solutions](solutions/compling_practical5_2627_solutions.ipynb) | [open in Colab](https://colab.research.google.com/github/timvdc/computational-linguistics-course/blob/main/solutions/compling_practical5_2627_solutions.ipynb) |
