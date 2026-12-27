@@ -8,7 +8,7 @@ Slides, announcements and everything else are on Toledo. While Toledo is unavail
 ## Lectures, project and archive
 
 - **Lecture slides:** the PDFs of lectures 1 to 10 are in the [lectures](lectures) folder. Lecture 6 was a guest lecture; no slides from us are available for it.
-- **Project:** the [project description](project/description.md) and the [grading rubric](project/rubric.md). The deadline is Tuesday 12 January 2027, submitted via Toledo.
+- **Project:** the [project description](project/description.md) and the [grading rubric](project/rubric.md). The deadline is currently unchanged, submitted via Toledo.
 - **Toledo archive:** KU Leuven provides a read-only copy of Toledo at `lms-backup.icts.kuleuven.be`, reached through the Toledo portal. It may not be up to date.
 
 ## How to use these notebooks
