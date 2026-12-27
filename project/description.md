@@ -15,7 +15,7 @@ You will:
 
 Choose one of the following:
 
-- Toxic Comment Classification: a prepared dataset is provided (Jigsaw Toxic Comment dataset)
+- Toxic Comment Classification: a prepared dataset is provided (Jigsaw Toxic Comment dataset: [zip file](https://www.ccl.kuleuven.be/Courses/compling/project/toxic_comment_dataset.zip), train and test sets, 38 MB)
 - A dataset of your choice, for example:
   - emotion classification
   - news topic categorisation
