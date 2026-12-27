@@ -1,7 +1,13 @@
 # Computational Linguistics (KU Leuven, 2026-2027)
 
 Notebooks for the course *Computational Linguistics* (H02B6A / G0D21A), Tim Van de Cruys.
-Slides, announcements and everything else are on Toledo.
+Slides, announcements and everything else are on Toledo. While Toledo is unavailable, use the files below.
+
+## Lectures, project and archive
+
+- **Lecture slides:** the PDFs of lectures 1 to 10 are in the [lectures](lectures) folder. Lecture 6 was a guest lecture; no slides from us are available for it.
+- **Project:** the [project description](project/description.txt) and the [grading rubric](project/rubric.txt). The deadline is Tuesday 12 January 2027, submitted via Toledo.
+- **Toledo archive:** KU Leuven provides a read-only copy of Toledo at `lms-backup.icts.kuleuven.be`, reached through the Toledo portal. It may not be up to date.
 
 ## How to use these notebooks
 
