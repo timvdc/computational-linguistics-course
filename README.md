@@ -1,5 +1,7 @@
 # Computational Linguistics (KU Leuven, 2026-2027)
 
+> **Note (last updated: 27 December 2026).** This page is a temporary archive because of the Toledo outage. It has been reconstructed from local files and is not guaranteed to be complete or current. Dates, deadlines and the wording of the project and rubric may still change. Toledo remains authoritative: check it as soon as it is back.
+
 Notebooks for the course *Computational Linguistics* (H02B6A / G0D21A), Tim Van de Cruys.
 Slides, announcements and everything else are on Toledo. While Toledo is unavailable, use the files below.
 

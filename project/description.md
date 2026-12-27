@@ -1,5 +1,7 @@
 # Computational Linguistics: course project
 
+> **Note (last updated: 27 December 2026).** This page is a temporary archive because of the Toledo outage. It has been reconstructed from local files and is not guaranteed to be complete or current. Dates, deadlines and the wording of the project and rubric may still change. Toledo remains authoritative: check it as soon as it is back.
+
 The course is evaluated through a project in which you design, implement, and compare two NLP models. The aim is to explore different modelling paradigms, evaluate their behaviour, and reflect on their interpretability.
 
 ## Project requirements
@@ -48,4 +50,4 @@ Choose one of the following:
 
 - A notebook that runs from top to bottom, with saved outputs; optionally a separate report.
 - Submission via Toledo.
-- Deadline: Tuesday 12 January 2027.
+- Deadline: Tuesday 12 January 2027 (provisional; to be confirmed on Toledo).
