@@ -50,4 +50,4 @@ Choose one of the following:
 
 - A notebook that runs from top to bottom, with saved outputs; optionally a separate report.
 - Submission via Toledo.
-- Deadline: Tuesday 12 January 2027 (provisional; to be confirmed on Toledo).
+- Deadline: Tuesday 12 January 2027 (currently unchanged).
