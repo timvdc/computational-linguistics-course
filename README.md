@@ -1,13 +1,27 @@
 # Computational Linguistics (KU Leuven, 2026-2027)
 
-> **Note (last updated: 27 December 2026, 20:24).** This page is a temporary archive because of the Toledo outage. It has been reconstructed from local files and is not guaranteed to be complete or current. Dates, deadlines and the wording of the project and rubric may still change. Toledo remains authoritative: check it as soon as it is back.
+> **Note (last updated: 27 December 2026, 20:24).** This page is a temporary archive because of the Toledo outage. It has been reconstructed from local files and is not guaranteed to be complete or current. Toledo remains authoritative: check it as soon as it is back.
 
 Course materials for *Computational Linguistics* (H02B6A / G0D21A), Tim Van de Cruys: notebooks, solutions, lecture slides, project description and rubric. Announcements and submissions are on Toledo.
 
-## Lecture slides, project and archive
+## Lecture slides
 
-- **Lecture slides:** the PDFs of lectures 1 to 10 are in the [lectures](lectures) folder.
-- **Project:** the [project description](project/description.md) and the [grading rubric](project/rubric.md). The deadline is currently unchanged, submitted via Toledo (when it is back online).
+| Lecture | Date | Slides |
+|---|---|---|
+| 1 | 22 Sep 2026 | [Introduction](lectures/compling_lecture1_2026.pdf) |
+| 2 | 29 Sep 2026 | [Probability and machine learning](lectures/compling_lecture2_2026.pdf) |
+| 3 | 6 Oct 2026 | [Language models and word meaning](lectures/compling_lecture3_2026.pdf) |
+| 4 | 20 Oct 2026 | [Neural architectures for sentence processing](lectures/compling_lecture4_2026.pdf) |
+| 5 | 3 Nov 2026 | [Machine translation](lectures/compling_lecture5_2026.pdf) |
+| 6 | 10 Nov 2026 | Guest lecture |
+| 7 | 17 Nov 2026 | [Large language models](lectures/compling_lecture7_2026.pdf) |
+| 8 | 24 Nov 2026 | [Linguistics?](lectures/compling_lecture8_2026.pdf) |
+| 9 | 1 Dec 2026 | [Interpretability and bias](lectures/compling_lecture9_2026.pdf) |
+| 10 | 8 Dec 2026 | [Applications in the humanities](lectures/compling_lecture10_2026.pdf) |
+
+## Project
+
+The [project description](project/description.md) and the [grading rubric](project/rubric.md). The deadline is currently unchanged, submitted via Toledo (when it is back online).
 
 ## How to use these notebooks
 
