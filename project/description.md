@@ -1,6 +1,8 @@
+# Computational Linguistics: course project
+
 The course is evaluated through a project in which you design, implement, and compare two NLP models. The aim is to explore different modelling paradigms, evaluate their behaviour, and reflect on their interpretability.
 
-Project requirements
+## Project requirements
 
 You will:
 
@@ -9,7 +11,7 @@ You will:
 - Evaluate both models using appropriate metrics
 - Provide a comparative discussion focusing on performance and interpretability
 
-Task options
+## Task options
 
 Choose one of the following:
 
@@ -24,7 +26,7 @@ Choose one of the following:
   - a dataset in another language
   - other proposals welcome
 
-Methodological requirements
+## Methodological requirements
 
 - Use a fixed train/development/test split. The test set is used once, at the end.
 - Report a simple baseline (majority class, a few rules) next to the two models.
@@ -33,20 +35,16 @@ Methodological requirements
 - Every claim in the discussion is backed by an output in the notebook.
 - Generative AI (coding assistants, chatbots) may be used and must be declared. You are responsible for every line of code and every claim.
 
-4 ECTS vs. 6 ECTS
+## 4 ECTS vs. 6 ECTS
 
-4 ECTS version
+**4 ECTS version:** complete the project as described above: two models, evaluation, and the discussion of performance and interpretability.
 
-Complete the project as described above: two models, evaluation, and the discussion of performance and interpretability.
-
-6 ECTS version
-
-All of the above, plus one extended component (choose one):
+**6 ECTS version:** all of the above, plus one extended component (choose one):
 
 - A deeper, linguistically anchored discussion of interpretability, or
 - A thorough discussion of your model (or related models) within a digital-humanities research context.
 
-Deliverables and deadline
+## Deliverables and deadline
 
 - A notebook that runs from top to bottom, with saved outputs; optionally a separate report.
 - Submission via Toledo.
